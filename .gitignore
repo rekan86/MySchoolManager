@@ -1,0 +1,5 @@
+school.db
+*.db
+.buildozer/
+bin/
+__pycache__/
